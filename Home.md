@@ -1,4 +1,4 @@
----
+![](https://github.com/kaushalb/R-project-group/raw/master/data/gdp.png)---
 output:
   html_document: default
   pdf_document: default
@@ -45,7 +45,7 @@ Info-201: Technical Foundations of Informatics:
   - This data sets includes the GDP of countries around the world, which will be matched with the previous said dataset.  Combining the two allows us to see how the economic factor influences the suicide rates.
   
 ### 4.0 Information Vizualisations  
-![](data/gdp.png)  
+https://github.com/kaushalb/R-project-group/raw/master/data/gdp.png
 - The image above is a screenshot of the interactive map from the website of the World Bank, which we retrieved the data from.  It shows the GDP of countries in 2018, sorted by the hue of the color.  
 
 ![](data/suicide.png)  
